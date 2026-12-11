@@ -1,7 +1,7 @@
 #![no_std]
 #![forbid(unsafe_code)]
 
-//! Byte-Y-Mice (`bym-core`): a deterministic, `no_std`, tick-driven maze-chase engine.
+//! Byte-Y-Mice (`ldlt-bym`): a deterministic, `no_std`, tick-driven maze-chase engine.
 //!
 //! The player is a mouse eating crumbs in a maze while cats and other creatures roam.
 //! Power-ups grant temporary abilities. Some creatures turn friendly under explicit,
